@@ -16,7 +16,7 @@ Try out SVG-edit 2.6 demo, the latest stable release.
 For the adventurous ones, please do try out the trunk build demo (This is the development code of the next version).
 Videos / Screencasts
 
-* [SVG-edit 2.4 Part 1](http://www.youtube.com/watch?v=zpC7b1ZJvvM)VG-edit 2.4 Part 1
+* [SVG-edit 2.4 Part 1](http://www.youtube.com/watch?v=zpC7b1ZJvvM)
 * [SVG-edit 2.4 Part 2](http://www.youtube.com/watch?v=mDzZEoGUDe8)
 * [SVG-edit 2.3 Features](http://www.youtube.com/watch?v=RVIcIy5fXOc)
 * [Introduction to SVG-edit (Version 2.2)](http://www.youtube.com/watch?v=ZJKmEI06YiY)
