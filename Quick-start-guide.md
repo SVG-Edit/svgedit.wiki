@@ -8,4 +8,4 @@ How to set up your first SVG-Edit installation.
 
 # Customizing
 * Create a config.js file in the svg-edit folder
-* Add settings from the svg-edit/config-sample.js file
+* Add settings from the [svg-edit/config-sample.js](https://github.com/SVG-Edit/svgedit/blob/master/editor/config-sample.js) file
