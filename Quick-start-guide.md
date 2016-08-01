@@ -1,9 +1,9 @@
 How to set up your first SVG-Edit installation.
 
-* Unpack the svg-edit folder to your webserver
+* Unpack the editor folder from a release or the repository to your webserver - we'll call it svg-edit for uniqueness
 * Add an iframe to your site with the editor:
 ```html
-<iframe src="svg-edit/editor/svg-editor.html" width="100%" height="100%"></iframe>
+<iframe src="svg-edit/svg-editor.html" width="100%" height="100%"></iframe>
 ```
 
 # Customizing
