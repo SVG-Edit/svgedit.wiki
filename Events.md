@@ -1,3 +1,16 @@
+# save
+
+You can hook to the save event (e.g. in an extension), to handle saving the svg file differently:
+
+## Example
+```javascript
+svgEditor.setCustomHandlers({
+ save: function(win, data) {
+  // Save svg
+ }
+});
+```
+
 # svgEditorReady
 
 The svgEditorReady event is triggered when the editor is loaded.
