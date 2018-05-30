@@ -10,7 +10,11 @@ Note that if you create a "config.js" file in the "editor" directory, this will 
 
 This is the general format for an extension:
 
-svgEditor.addExtension("extensionName", function(methods) { return extensionData; });
+```js
+svgEditor.addExtension('extensionName', function (methods) {
+    return extensionData;
+});
+```
 
 The first parameter (extensionName) is the unique name for this extension.
 
@@ -20,21 +24,21 @@ The basic Hello world extension can be used as an example on how to create a bas
 
 The basic structure of this plugin looks like this:
 
-``` svgEditor.addExtension("Hello World", function() {
+```js
+svgEditor.addExtension('Hello World', function () {
 
-// Returning an object is optional as of v2.7+
-return {
-    // name: "", // A name has traditionally been added but apparently not needed?
-    svgicons: "extensions/helloworld-icon.xml",
+  // Returning an object is optional as of v2.7+
+  return {
+    // name: '', // A name has traditionally been added but apparently not needed?
+    svgicons: 'extensions/helloworld-icon.xml',
     buttons: [{...}],
-    mouseDown: function() {
-        ...
+    mouseDown () {
+      ...
     },
-
-    mouseUp: function(opts) {
-        ...
+    mouseUp (opts) {
+      ...
     }
-};
+  };
 }); 
 ```
 
@@ -46,9 +50,8 @@ Buttons can appear either in the mode panel (left panel) or the context panel (t
 
 Each button is an object with the following properties (added to the array "buttons" on the object provided by the extension):
 
-
 | Property | Description | Required? |
-|:-------------|:----------------|:--------------|
+|:---------|:------------|:----------|
 | id (string) | A unique identifier for this button. If SVG icons are used, this must match the ID used in the icon file. | Yes |
 | type (string) | Type of button. Must be either 'mode' or 'context' | Yes |
 | title (string) | The tooltip text that will appear when the user hovers over the icon | Yes |
@@ -80,7 +83,7 @@ Context tools appear in the top toolbar whenever a certain type of element is se
 These are added by the extension returning an object with the property "context_tools".
 
 | Property | Description | Required? |
-|:-------------|:----------------|:--------------|
+|:---------|:------------|:----------|
 | panel (string) | The ID of the existing panel for the tool to be added to | Yes |
 | container_id (string) | The ID to be given to the tool's container element | No |
 | type (string) | The type of tool being added. Must be one of the following: 'tool_button', 'select', 'input' | Yes |
@@ -99,7 +102,7 @@ These are added by the extension returning an object with the property "context_
 Most plugins will want to run functions when certain events are triggered. This is a list of the current events that can be hooked onto. All events are optional.
 
 | Event | Description | Parameters | Return value expected |
-|:----------|:----------------|:---------------|:--------------------------|
+|:------|:------------|:-----------|:----------------------|
 | mouseDown | The main (left) mouse button is held down on the canvas area | Supplies an object with these properties: evt (the event object), start_x (x coordinate on canvas), start_y (y coordinate on canvas), selectedElements (an array of the selected Elements) | An optional object with started: true to indicate that creating/editing has started |
 | mouseMove | The mouse is moved on the canvas area | Same as for mouseDown, but with a selected property that refers to the first selected element | None |
 | mouseUp | The main (left) mouse button is released (anywhere) | Same as for mousedown | An optional object with these properties: element (the element being affected), keep (boolean that indicates if the current element should be kept) started (boolean that indicates if editing should still be considered as "started") |
@@ -125,7 +128,7 @@ A variety of methods can be accessed within plugins. In the future, we hope to h
 These are supplied in an object through the first parameter of the extension function (see "methods" variable in above example).
 
 | Name | Description |
-|:---------|:----------------|
+|:-----|:------------|
 | svgroot (element) | The workarea's root SVG element. NOT the root SVG element of the image being edited |
 | svgcontent (element) | The root SVG element of the image being edited |
 | nonce (number) | The unique identifier given to this image |
@@ -134,7 +137,7 @@ These are supplied in an object through the first parameter of the extension fun
 ## svgEditor public methods
 
 | Name | Description | Params | Return value |
-|:---------|:----------------|:-----------|:-----------------|
+|:-----|:------------|:-------|:-------------|
 | setCustomHandlers() | Override default SVG open, save, and export behaviors | Accepts object with all optional properties, "open", "save", and "exportImage"; "open" is not passed any parameters; "saved" is passed a string containing the SVG; "exportImage" is passed an object containing the properties: "svg" with the SVG contents as a string, "datauri" with the contents as a data URI, "issues" with an array of UI strings pertaining to relevant known CanVG issues, "type" indicating the chosen image type ("PNG", "JPEG", "BMP", "WEBP") (or, as planned for 3.0.0, "PDF" type), "mimeType" for the MIME type, "exportWindowName" as a convenience for passing along a window.name to target a window on which the export could be added, and "quality" as a decimal between 0 and 1 (for use with JPEG or WEBP) | (None) |
 | ... | ... | ... | ... |
 
@@ -143,7 +146,7 @@ These are supplied in an object through the first parameter of the extension fun
 These are supplied in an object through the first parameter of the extension function (see "methods" variable in above example).
 
 | Name | Description |
-|:---------|:----------------|
+|:-----|:------------|
 | addCommandToHistory() | | 
 | addGradient() | | 
 | addSvgElementFromJson() | | 
