@@ -36,11 +36,11 @@ If you are acting within the frame, you may use `svgEditor.ready` (see [Within-f
 
 - Canvas object. See [Canvas events](#Canvas-events)
 
-## `svgEditor.canvas.bind(eventName, callback)`
+## `svgEditor.canvas.bind(eventName, function () {})`
 
 - Method for listening to canvas events. See [Canvas events](#Canvas-events)
 
-## `svgEditor.ready()`
+## `svgEditor.ready(function () {})`
 
 Method for listening to editor callbacks. Used internally as well.
 
