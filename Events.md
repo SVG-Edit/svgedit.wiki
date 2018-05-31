@@ -60,22 +60,23 @@ canvas.bind(eventName, callback);
 
 All events below are currently called from within `svgcanvas.js` except where noted. All events are also defined internally except where noted.
 
-**TODO: Finish arguments**
-
 |Event|Where bound/defined (besides editor)|Where called (besides canvas)|Argument passed (besides `window`)
 |-----|------------------------------------|-----------------------------|----------------------------------|
-|`changed` | | (Also called from `draw.js`, `ext-arrows.js`, `ext-foreignObject.js`, `ext-markers.js`, `ext-polygon.js`, `ext-star.js`, and `path.js`) |
-|`cleared` | Not defined internally. | |
-|`contextset` | | Only called from `draw.js` |
-|`exported` | | |
-|`exportedPDF` | |  |
-|`extension_added` | |  |
-|`pointsAdded` | Not defined internally. |  |
-|`saved` | |  |
-|`selected` | | Also called from `path.js` |
-|`setnonce` | Only defined in `ext-arrows.js` | |
-|`transition` | |  |
-|`updateCanvas` | |  |
-|`unsetnonce` | Only defined in `ext-arrows.js` |  |
-|`zoomed` | |  |
-|`zoomDone` | |  |
+|`changed` | | (Also called from `draw.js`, `ext-arrows.js`, `ext-foreignObject.js`, `ext-markers.js`, `ext-polygon.js`, `ext-star.js`, and `path.js`) | Array of what was changed (elements, layers)
+|`cleared` | Not defined internally. | | None
+|`contextset` | | Only called from `draw.js` | `null` or set current group element
+|`exported` | | | Object with `datauri` (string), `bloburl` (string), `svg` (as a string), `issues` (array), `issueCodes` (array), type (the imgType), mimeType, quality, exportWindowName
+|`exportedPDF` | |  | Object with `svg` (string), issues (array of human-readable descriptions of corresponding `issueCodes`), `issueCodes` (array of any of "feGaussianBlur", "foreignObject", "[stroke-dasharray]", or "text"), `exportWindowName` (string) and `dataurlstring` (string) (or `outputType` value if passed in to `exportPDF`)
+|`extension_added` | |  | Canonicalized extensions object (e.g., object returned by extension function passed to 2nd argument of `svgEditor.addExtension` or object passed into that argument); includes `callback`
+|`pointsAdded` | Not defined internally. |  | Object with `closedSubpath` boolean and `grips` array of grips elements
+|`saved` | |  | SVG canvas converted to string
+|`selected` | | Also called from `path.js` | Array of selected elements
+|`setnonce` | Only defined in `ext-arrows.js` | | String or number
+|`transition` | |  | Array of selected elements
+|`updateCanvas` | |  | Object with `center` boolean and `newCtr` object (with `x` and `y` numbers)
+|`unsetnonce` | Only defined in `ext-arrows.js` |  | No arguments
+|`zoomed` | |  | Object with `x`, `y`, `width`, `height`, and `factor` (all numbers)
+|`zoomDone` | |  | No arguments
+
+
+**TODO: Context menu handlers**
