@@ -44,7 +44,7 @@ If you are acting within the frame, you may use `svgEditor.ready` (see [Within-f
 
 Method for listening to editor callbacks. Used internally as well.
 
-No arguments
+No arguments passed to callback.
 
 # Canvas events
 
@@ -63,7 +63,7 @@ All events below are currently called from within `svgcanvas.js` except where no
 |Event|Where bound/defined (besides editor)|Where called (besides canvas)|Argument passed (besides `window`)
 |-----|------------------------------------|-----------------------------|----------------------------------|
 |`changed` | | (Also called from `draw.js`, `ext-arrows.js`, `ext-foreignObject.js`, `ext-markers.js`, `ext-polygon.js`, `ext-star.js`, and `path.js`) | Array of what was changed (elements, layers)
-|`cleared` | Not defined internally. | | None
+|`cleared` | Not defined internally. | | No argument
 |`contextset` | | Only called from `draw.js` | `null` or set current group element
 |`exported` | | | Object with `datauri` (string), `bloburl` (string), `svg` (as a string), `issues` (array), `issueCodes` (array), type (the imgType), mimeType, quality, exportWindowName
 |`exportedPDF` | |  | Object with `svg` (string), issues (array of human-readable descriptions of corresponding `issueCodes`), `issueCodes` (array of any of "feGaussianBlur", "foreignObject", "[stroke-dasharray]", or "text"), `exportWindowName` (string) and `dataurlstring` (string) (or `outputType` value if passed in to `exportPDF`)
@@ -74,9 +74,9 @@ All events below are currently called from within `svgcanvas.js` except where no
 |`setnonce` | Only defined in `ext-arrows.js` | | String or number
 |`transition` | |  | Array of selected elements
 |`updateCanvas` | |  | Object with `center` boolean and `newCtr` object (with `x` and `y` numbers)
-|`unsetnonce` | Only defined in `ext-arrows.js` |  | No arguments
+|`unsetnonce` | Only defined in `ext-arrows.js` |  | No argument
 |`zoomed` | |  | Object with `x`, `y`, `width`, `height`, and `factor` (all numbers)
-|`zoomDone` | |  | No arguments
+|`zoomDone` | |  | No argument
 
 
 **TODO: Context menu handlers**
