@@ -46,6 +46,10 @@ Method for listening to editor callbacks. Used internally as well.
 
 No arguments passed to callback.
 
+# Extension events
+
+See [[Extension-Docs]]
+
 # Canvas events
 
 Canvas events are listened to with the following:
