@@ -127,63 +127,6 @@ These are supplied in an object through the first parameter of the extension fun
 | setCustomHandlers() | Override default SVG open, save, and export behaviors | Accepts object with all optional properties, "open", "save", and "exportImage"; "open" is not passed any parameters; "saved" is passed a string containing the SVG; "exportImage" is passed an object containing the properties: "svg" with the SVG contents as a string, "datauri" with the contents as a data URI, "issues" with an array of UI strings pertaining to relevant known CanVG issues, "type" indicating the chosen image type ("PNG", "JPEG", "BMP", "WEBP") (or, as planned for 3.0.0, "PDF" type), "mimeType" for the MIME type, "exportWindowName" as a convenience for passing along a window.name to target a window on which the export could be added, and "quality" as a decimal between 0 and 1 (for use with JPEG or WEBP) | (None) |
 | ... | ... | ... | ... |
 
-## svgCanvas private methods
-
-These are supplied in an object through the first parameter of the extension function (see "methods" variable in above example).
-
-| Name | Description |
-|:-----|:------------|
-| addCommandToHistory() | | 
-| addGradient() | | 
-| addSvgElementFromJson() | | 
-| assignAttributes() | | 
-| BatchCommand() | | 
-| call() | | 
-| ChangeElementCommand() | | 
-| cleanupElement() | | 
-| copyElem() | | 
-| ffClone() | | 
-| findDefs() | |
-| findDuplicateGradient() | |
-| fromXml() | |
-| getElem() | |
-| getId() | |
-| getIntersectionList() | |
-| getNextId() | |
-| getPathBBox() | |
-| getUrlFromAttr() | |
-| hasMatrixTransform() | |
-| identifyLayers() | |
-| InsertElementCommand() | |
-| isIdentity() | |
-| logMatrix() | |
-| matrixMultiply() | |
-| MoveElementCommand() | |
-| preventClickDefault() | |
-| recalculateAllSelectedDimensions() | |
-| recalculateDimensions() | |
-| remapElement() | |
-| RemoveElementCommand() | |
-| removeUnusedGrads() | |
-| resetUndoStack() | |
-| round() | |
-| runExtensions() | |
-| sanitizeSvg() | |
-| Selector() | |
-| SelectorManager() | |
-| shortFloat() | |
-| svgCanvasToString() | |
-| SVGEditTransformList() | |
-| svgToString() | |
-| toString() | |
-| toXml() | |
-| transformBox() | |
-| transformListToTransform() | |
-| transformPoint() | |
-| transformToObj() | |
-| walkTree() |
-
-
 ## svgCanvas public methods
 
 | Name | Description |
