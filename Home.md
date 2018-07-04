@@ -1,4 +1,4 @@
-The wiki is in the process of being moved to the repository docs.
+The wiki has been moved to the repository docs.
 
 Documentation additions can be made as PRs.
 
