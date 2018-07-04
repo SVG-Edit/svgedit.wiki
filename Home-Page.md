@@ -1,3 +1,5 @@
+The items below need to be migrated or deleted.
+
 ## Features
 
 SVG-edit is an online vector graphics editor that uses only JavaScript, HTML5, CSS and SVG (i.e. no server-side functionality). SVG-edit has the following features:
