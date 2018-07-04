@@ -109,13 +109,6 @@ Most plugins will want to run functions when certain events are triggered. This 
 
 A variety of methods can be accessed within plugins. In the future, we hope to have them all properly documented, for now here is the current list of function/variable names.
 
-## svgCanvas variables
+## svgCanvas properties
 
 These are supplied in an object through the first parameter of the extension function (see "methods" variable in above example).
-
-| Name | Description |
-|:-----|:------------|
-| svgroot (element) | The workarea's root SVG element. NOT the root SVG element of the image being edited |
-| svgcontent (element) | The root SVG element of the image being edited |
-| nonce (number) | The unique identifier given to this image |
-| selectorManager (object) | The object that manages selection information |
