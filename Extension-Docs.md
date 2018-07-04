@@ -100,15 +100,3 @@ These are added by the extension returning an object with the property "context_
 | size (integer) | Value of the "size" attribute of the tool input | No |
 | spindata (object) | When added to a tool of type "input", this tool becomes a "spinner" which allows the number to be in/decreased. For data required see The SpinButton script | No |
 | colnum (integer) | Added as part of the option list class. | No |
-
-## SVG-Edit events
-
-Most plugins will want to run functions when certain events are triggered. This is a list of the current events that can be hooked onto. All events are optional.
-
-## Helper functions
-
-A variety of methods can be accessed within plugins. In the future, we hope to have them all properly documented, for now here is the current list of function/variable names.
-
-## svgCanvas properties
-
-These are supplied in an object through the first parameter of the extension function (see "methods" variable in above example).
