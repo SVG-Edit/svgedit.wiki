@@ -1,6 +1,1 @@
-Welcome to the svgedit wiki!
-
-You can start with the [[quick start guide]].
-
-# Documentation
-* [[Extension Docs]]
+The wiki is in the process of being moved to the repository docs.
