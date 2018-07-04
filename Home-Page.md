@@ -1,33 +1,3 @@
-# Introduction
-
-SVG-edit is a fast, web-based, JavaScript-driven SVG drawing editor that works in any modern browser.
-Recent news
-
-## Release dates
-
-- 2013-01-15: SVG-edit 2.6 was released 
-    - Support for Internet Explorer 9
-    - In-group editing
-    - Image library
-    - Shape library
-    - Context menu
-    - Cut/Copy/Paste
-    - Gridlines, snap to grid
-    - Merge layers
-    - Duplicate layer
-    - many more 
-
-## Demos
-
-For the adventurous ones, please do try out the `master` demo (This is the development code of the next version).
-
-### Videos / Screencasts
-
-* [SVG-edit 2.4 Part 1](http://www.youtube.com/watch?v=zpC7b1ZJvvM)
-* [SVG-edit 2.4 Part 2](http://www.youtube.com/watch?v=mDzZEoGUDe8)
-* [SVG-edit 2.3 Features](http://www.youtube.com/watch?v=RVIcIy5fXOc)
-* [Introduction to SVG-edit (Version 2.2)](http://www.youtube.com/watch?v=ZJKmEI06YiY)
-
 ## Features
 
 SVG-edit is an online vector graphics editor that uses only JavaScript, HTML5, CSS and SVG (i.e. no server-side functionality). SVG-edit has the following features:
@@ -76,12 +46,6 @@ SVG-edit works directly in the browser. There have been several side projects: A
 
 In browsers that support the W3C File API, this editor allows you to open local files. The set of browsers in which this supported is: Firefox 3.6+, Chrome 6+, Safari 5+, and Opera 11.10+ (builds from 2011-04-05 onwards).
 Supported browsers
-
-* Firefox 1.5+
-* Opera 9.50+
-* Safari 4+
-* Chrome 1+
-* IE 6+ (with the [Chrome Frame plugin](http://www.chromium.org/developers/how-tos/chrome-frame-getting-started?csw=1), native IE9 support in 2.6) 
 
 ## Support the project
 
